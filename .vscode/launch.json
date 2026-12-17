@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "EduSphere Dev Server",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "cmd.exe /c npm.cmd run dev",
+      "cwd": "C:\\Users\\dipan\\antigavity\\serene-Pulse"
+    },
+    {
+      "name": "EduSphere Browser Launcher (Chrome)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:3000",
+      "webRoot": "C:\\Users\\dipan\\antigavity\\serene-pulse\\src",
+      "runtimeExecutable": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "name": "npm install && npm run dev",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "cmd.exe /c \"npm.cmd install && npm.cmd run dev\"",
+      "cwd": "C:\\Users\\dipan\\antigavity\\serene-Pulse"
+    }
+  ]
+}
